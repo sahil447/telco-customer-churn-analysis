@@ -5,6 +5,11 @@ An end-to-end data analysis project exploring customer churn in the telecommunic
 
 The objective is to identify customer segments associated with higher churn, understand patterns in customer behaviour, and develop data-driven customer retention recommendations.
 
+## Project Notebook
+
+- **Kaggle Notebook:** [View the complete analysis on Kaggle](https://www.kaggle.com/code/ruleryt/telco-customer-churn-analysis-python-eda/notebook)
+- **GitHub Notebook:** [View the Jupyter Notebook](telco_customer_churn_analysis.ipynb)
+
 ## Dataset
 - **Source:** [Telco Customer Churn Dataset — Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 - **Records:** 7,043 customers
