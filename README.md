@@ -8,7 +8,7 @@ The objective is to identify customer segments associated with higher churn, und
 ## Project Notebook
 
 - **Kaggle Notebook:** [View the complete analysis on Kaggle](https://www.kaggle.com/code/ruleryt/telco-customer-churn-analysis-python-eda/notebook)
-- **GitHub Notebook:** [View the Jupyter Notebook](telco_customer_churn_analysis.ipynb)
+- **GitHub Notebook:** [View the Jupyter Notebook](telco-customer-churn-analysis-python-eda.ipynb)
 
 ## Dataset
 - **Source:** [Telco Customer Churn Dataset — Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
